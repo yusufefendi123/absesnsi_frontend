@@ -8,6 +8,15 @@ import Absen from "./absen";
 
 import ProtectedRoute from "./ProtectedRoute";
 
+function Home() {
+  return (
+    <div>
+      <h1>Absen Sekarang</h1>
+      <p>Selamat datang di aplikasi absen.</p>
+    </div>
+  );
+}
+
 function App() {
   return (
     <Router>
@@ -15,10 +24,10 @@ function App() {
 
       <div style={{ padding: 20 }}>
         <Routes>
+          <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 
-          {/* PROTEKSI HALAMAN ABSEN */}
           <Route
             path="/absen"
             element={
